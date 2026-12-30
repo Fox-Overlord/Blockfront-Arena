@@ -1,4 +1,4 @@
-# Blockfront Arena V6: complete replacement
+# Blockfront Arena V7: complete replacement
 
 Includes the entire website and multiplayer server. No patch script is needed.
 
@@ -14,11 +14,14 @@ WASD move, mouse aim, left-click shoot, R reload, G grenade, E enter/exit tank n
 ## Prototype limitations
 Player position and direct damage are networked, but server-side anti-cheat is not implemented. Grenades, bots and all explosion effects are not fully synchronised between clients. Visuals use 2D raycasting with detailed sprites rather than a full 3D engine.
 
-## New in V6
+## New in V7
 A bottom-screen health bar and ammo counter, tank-mode status banner, cannon reload countdown, and distinct tank appearance for other players driving tanks.
 
-## V6 desktop HUD fix
+## V7 desktop HUD fix
 HUD now uses a fixed, high-z-index layer and a gameplay class so it is visible on desktop as well as mobile.
 
-## V6 controls
+## V7 controls
 Space jumps, F or the knife button attacks at close range. Choose 5, 10, or 20 kills as a win target. Damage flashes red; death and victory show result screens. Mobile adds Jump and Knife buttons.
+
+## V7 vertical looking
+Mouse movement up/down now adjusts camera pitch. Touchscreen right-side dragging also supports vertical aiming. Pitch is clamped to avoid flipping the view. This is still a 2.5D raycasting engine, not true 3D geometry.
