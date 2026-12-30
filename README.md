@@ -1,4 +1,4 @@
-# Blockfront Arena V3: complete replacement
+# Blockfront Arena V4: complete replacement
 
 Includes the entire website and multiplayer server. No patch script is needed.
 
@@ -13,3 +13,6 @@ WASD move, mouse aim, left-click shoot, R reload, G grenade, E enter/exit tank n
 
 ## Prototype limitations
 Player position and direct damage are networked, but server-side anti-cheat is not implemented. Grenades, bots and all explosion effects are not fully synchronised between clients. Visuals use 2D raycasting with detailed sprites rather than a full 3D engine.
+
+## New in V4
+A bottom-screen health bar and ammo counter, tank-mode status banner, cannon reload countdown, and distinct tank appearance for other players driving tanks.
